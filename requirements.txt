@@ -1,0 +1,9 @@
+pandas
+google-play-scraper
+transformers
+torch
+sqlalchemy
+psycopg2-binary
+seaborn
+matplotlib
+wordcloud
